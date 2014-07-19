@@ -1,0 +1,1 @@
+Copyleft © 2013 www.webcol.net
